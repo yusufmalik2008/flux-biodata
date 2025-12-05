@@ -33,3 +33,13 @@ git clone https://github.com/yusufmalik2008/flux-and-portofolio.git
 cd flux-and-portofolio
 npm install
 npm run dev
+
+
+<img width="1901" height="878" alt="image" src="https://github.com/user-attachments/assets/f8a6ad69-b976-40cd-adb7-c0f10122857a" />
+<img width="1858" height="875" alt="image" src="https://github.com/user-attachments/assets/132d9492-a19f-4539-a7c9-17dac9890b44" />
+<img width="1874" height="863" alt="image" src="https://github.com/user-attachments/assets/147f2cfd-0366-4371-856e-b30eb195d21a" />
+<img width="1874" height="866" alt="image" src="https://github.com/user-attachments/assets/55f40bf4-10da-425f-98cf-9fc48077a8c0" />
+<img width="1841" height="849" alt="image" src="https://github.com/user-attachments/assets/9e008a40-8921-42d5-b578-3c19c4582c83" />
+<img width="1860" height="872" alt="image" src="https://github.com/user-attachments/assets/01d85b47-7e6c-4f30-877f-668e7ada9f5c" />
+
+
