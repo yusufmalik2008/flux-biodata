@@ -34,7 +34,7 @@ cd flux-and-portofolio
 npm install
 npm run dev
 
-
+```
 <img width="1901" height="878" alt="image" src="https://github.com/user-attachments/assets/f8a6ad69-b976-40cd-adb7-c0f10122857a" />
 <img width="1858" height="875" alt="image" src="https://github.com/user-attachments/assets/132d9492-a19f-4539-a7c9-17dac9890b44" />
 <img width="1874" height="863" alt="image" src="https://github.com/user-attachments/assets/147f2cfd-0366-4371-856e-b30eb195d21a" />
