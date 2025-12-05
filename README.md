@@ -1,5 +1,5 @@
 # Flux & Portofolio – Next.js + Framer Motion + GSAP
-
+**GAMBAR DIBAWAH**
 Website portofolio modern dengan animasi super smooth, dibangun menggunakan teknologi terkini.
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
